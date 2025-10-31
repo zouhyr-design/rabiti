@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جارِ إعداد الرابط الخاص بك...</title>
+    
+    <script>
+        // ** ضع رابط Adsterra Smartlink الخاص بك هنا **
+        const SMARTLINK_URL = "https://www.effectivegatecpm.com/ssxp47y9y?key=26aa0240f22e8ca593558f10b7a598a0"; 
+        
+        // ** مدة التأخير بالمللي ثانية (2000 مللي ثانية = 2 ثانية) **
+        const DELAY_MS = 2000; 
+
+        function redirectUser() {
+            // تنفيذ التوجيه
+            window.location.replace(SMARTLINK_URL);
+        }
+
+        // بدء عملية التوجيه بعد مدة التأخير المحددة (2 ثانية)
+        // يتم تنفيذ هذا بعد اكتمال تحميل الصفحة (window.onload)
+        window.onload = function() {
+            setTimeout(redirectUser, DELAY_MS);
+        };
+    </script>
+    
+    <style>
+        /* [تنسيقات CSS التي تجعل الصفحة تبدو جذابة] */
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+            text-align: center;
+            background: linear-gradient(135deg, #FF6B6B, #EE9322); 
+            background-size: 400% 400%;
+            animation: gradientAnimation 15s ease infinite;
+        }
+
+        @keyframes gradientAnimation {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .container {
+            background-color: rgba(0, 0, 0, 0.4);
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+        }
+        
+        h1 { font-size: 2.5em; margin-bottom: 15px; }
+        p { font-size: 1.2em; margin-top: 5px; }
+        .loading-text { color: #FFD93D; animation: pulse 1.2s infinite alternate; }
+        
+        @keyframes pulse {
+            from { transform: scale(1); opacity: 1; }
+            to { transform: scale(1.03); opacity: 0.8; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✅ جاري فحص الإتصال...</h1>
+        <p>سنقوم بتوجيهك إلى المحتوى المطلوب الآن.</p>
+        <p class="loading-text">⏱️ يرجى الانتظار (2 ثانية)...</p>
+    </div>
+</body>
+</html>
